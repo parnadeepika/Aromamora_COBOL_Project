@@ -1,0 +1,5 @@
+*.exe 
+*.c 
+*.c.h 
+*.c.l.h 
+data/*.DAT.* 

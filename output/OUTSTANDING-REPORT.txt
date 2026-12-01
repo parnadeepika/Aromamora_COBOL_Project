@@ -1,0 +1,65 @@
+                        AROMAMORA                                         PAGE          1
+                        OUTSTANDING INVOICES REPORT
+PROGRAMMER:  YOUR NAME
+
+CUSTOMER NAME                CUSTOMER NUMBER     ORDER NUMBER          INVOICE AMOUNT
+
+
+
+
+ALICE WILSON                 100004              1000006                $1,250.00
+DAVID MILLER                 100005              1000007                  $300.00
+JOHN SMITH                   100001              1000001                  $500.00
+JOHN SMITH                   100001              1000002                $1,000.00
+MARY JONES                   100002              1000003                  $750.00
+PETER BROWN                  100003              1000004                  $300.00
+PETER BROWN                  100003              1000005                  $200.00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TOTAL AMOUNT OUTSTANDING:     $4,300.00
+
+
+END OF REPORT
